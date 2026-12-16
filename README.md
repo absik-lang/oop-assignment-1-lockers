@@ -25,6 +25,3 @@ The six bags are 15, 35, 10, 25, 30, and 50 l. S6 is refused because the 50 l lo
 
 `Main` uses `LockerRoom`, which manages an array of `Locker` objects. Each `Locker` stores its size and current `Student`; each `Student` stores a name and bag size. `Tests` checks the operations and reports expected versus actual values.
 
-## AI use
-
-ChatGPT was used to draft and review the Java implementation, explain the greedy-allocation counterexample, and prepare the Task 4 run for barcode 261459. Review the code and be ready to explain it during the defense.

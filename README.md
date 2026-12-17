@@ -25,3 +25,31 @@ The six bags are 15, 35, 10, 25, 30, and 50 l. S6 is refused because the 50 l lo
 
 `Main` uses `LockerRoom`, which manages an array of `Locker` objects. Each `Locker` stores its size and current `Student`; each `Student` stores a name and bag size. `Tests` checks the operations and reports expected versus actual values.
 
+```mermaid
+classDiagram
+    Main ..> LockerRoom : uses
+    LockerRoom "1" --> "6" Locker : manages
+    Locker "0..1" --> Student : stores
+    Tests ..> LockerRoom : checks
+
+    class Main {
+        +main(args)
+    }
+
+    class LockerRoom {
+        -lockers: Locker[]
+    }
+
+    class Locker {
+        -size: int
+        -student: Student
+    }
+
+    class Student {
+        -name: String
+        -bagSize: int
+    }
+
+    class Tests
+```
+
